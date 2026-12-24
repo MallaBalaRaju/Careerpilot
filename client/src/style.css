@@ -1,0 +1,62 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172b4d;
+  background: #f4f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+
+.page { width: min(960px, calc(100% - 32px)); margin: 48px auto; }
+.page-header { margin-bottom: 28px; }
+.eyebrow { color: #3157d5; font-size: 12px; font-weight: 800; letter-spacing: .14em; }
+h1 { margin: 8px 0; font-size: clamp(30px, 5vw, 42px); }
+h2 { margin: 0 0 20px; font-size: 20px; }
+.subtitle { margin: 0; color: #64748b; }
+.panel, .application-card { padding: 24px; border: 1px solid #e2e8f0; border-radius: 14px; background: white; }
+.panel { box-shadow: 0 8px 24px #172b4d0a; }
+.application-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.application-form label { display: grid; gap: 7px; color: #475569; font-size: 14px; font-weight: 600; }
+.application-form input, .application-form select, .application-form textarea {
+  width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; color: #172b4d; background: white;
+}
+.application-form input:focus, .application-form select:focus, .application-form textarea:focus {
+  outline: 2px solid #3157d555; border-color: #3157d5;
+}
+.wide-field { grid-column: 1 / -1; }
+.form-actions, .card-actions { display: flex; gap: 8px; }
+.form-actions button, .card-actions button { padding: 9px 14px; border: 0; border-radius: 8px; color: white; background: #3157d5; font-weight: 650; }
+button:disabled { cursor: wait; opacity: .65; }
+.form-actions .secondary, .card-actions .secondary { color: #334155; background: #e8edf5; }
+.card-actions .danger { background: #b42335; }
+.applications-section { margin-top: 36px; }
+.applications-section h2 span { margin-left: 6px; color: #64748b; font-size: 14px; }
+.application-list { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.application-card { display: flex; justify-content: space-between; gap: 16px; }
+.application-card h3 { margin: 0 0 4px; }
+.application-card p { margin: 8px 0; color: #64748b; }
+.application-card .company { margin-top: 0; color: #334155; }
+.application-card a { color: #3157d5; }
+.status { display: inline-block; padding: 4px 9px; border-radius: 99px; color: #3157d5; background: #eef2ff; font-size: 12px; text-transform: capitalize; }
+.empty-state { padding: 24px; border: 1px dashed #cbd5e1; border-radius: 12px; color: #64748b; text-align: center; }
+.error-message { padding: 12px 16px; border-radius: 8px; color: #8f1d2c; background: #fff0f1; }
+
+@media (max-width: 600px) {
+  .page { margin: 28px auto; }
+  .application-form { grid-template-columns: 1fr; }
+  .wide-field { grid-column: auto; }
+  .application-card { flex-direction: column; }
+}
+
+.status-summary { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1rem 0; }
+.status-summary div { flex: 1 1 100px; background: #fff; border: 1px solid #dbe3eb; border-radius: 8px; padding: .7rem; text-transform: capitalize; }
+.status-summary strong { display: block; font-size: 1.4rem; }
+.filter-controls { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem; }
+.filter-controls label { flex: 1 1 200px; display: grid; gap: .35rem; }
+.filter-controls input, .filter-controls select { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; color: #172b4d; background: white; }
+.filter-controls input:focus, .filter-controls select:focus { outline: 2px solid #3157d555; border-color: #3157d5; }
+.card-actions { align-self: flex-start; }
