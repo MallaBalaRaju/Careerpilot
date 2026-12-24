@@ -64,6 +64,12 @@ Open the Vite URL (usually http://localhost:5173). The development server proxie
 
 Required: company, position. Status defaults to saved and is constrained to the five supported states. Optional: jobUrl, location, appliedAt (ISO date or null), resumeVersion, notes. Mongoose manages timestamps. Invalid inputs return 400; missing records return 404; successful deletion returns 204.
 
+## Demo screenshot
+
+Actual local app with synthetic example records (not real job applications).
+
+![CareerPilot job application tracker](docs/careerpilot-demo.png)
+
 ## Testing and demo
 
 ```powershell
